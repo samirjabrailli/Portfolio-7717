@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "Samir Carayilli",
+    "tagline": "Front End Developer",
+    "description": "Front End Developer specializing in modern web technologies including React, Next.js, and Tailwind CSS. Creating beautiful, responsive, and user-friendly web applications.",
+    "ogImage": "/profile.jpg",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "contact@samircarayilli.com",
+      "company": "Samir Carayilli",
       "address": ""
     },
     "legal": {
